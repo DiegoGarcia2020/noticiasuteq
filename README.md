@@ -3,9 +3,9 @@
 Aplicación Android desarrollada en **Kotlin** que consulta información institucional de la **UTEQ** desde **Supabase** usando el SDK `supabase-kt`. Contiene tres pantallas con **ListView** y elementos personalizados: las **últimas noticias**, los **videos de resúmenes semanales** y las **revistas mensuales**. Las imágenes se cargan desde Internet con **Glide** y los enlaces se abren mediante **Intent**.
 
 <div align="center">
-  <img src="capturas/noticias.png" alt="Noticias UTEQ" width="250"/>
-  <img src="capturas/videos.png" alt="Videos UTEQ" width="250"/>
-  <img src="capturas/revistas.png" alt="Revistas UTEQ" width="250"/>
+  <img src="Screenshot_20261130_211252.png" alt="Noticias UTEQ" width="250"/>
+  <img src="Screenshot_20261130_211951.png" alt="Videos UTEQ" width="250"/>
+  <img src="Screenshot_20261130_212106.png" alt="Revistas UTEQ" width="250"/>
 </div>
 
 ## Pantallas
