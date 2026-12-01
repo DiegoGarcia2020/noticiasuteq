@@ -2,15 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <!-- Colores institucionales UTEQ -->
-    <color name="uteq_green">#2E7D32</color>
-    <color name="uteq_green_title">#4CAF50</color>
-    <color name="uteq_gold">#D4B500</color>
+    <!-- Colores institucionales UTEQ: verde y dorado -->
+    <color name="uteq_green">#1B6E20</color>
+    <color name="uteq_green_title">#1B6E20</color>
+    <color name="uteq_gold">#D4A017</color>
     <!-- Textos y detalles -->
-    <color name="fondo">#FFFDF7FF</color>
-    <color name="texto">#3C3C3C</color>
-    <color name="enlace">#5B4FCF</color>
-    <color name="icono">#5C6BC0</color>
+    <color name="fondo">#F2F6F2</color>
+    <color name="texto">#2B2B2B</color>
+    <color name="texto_secundario">#5F6B5F</color>
+    <color name="enlace">#1B6E20</color>
+    <color name="icono">#1B6E20</color>
     <color name="youtube">#FF0000</color>
-    <color name="divisor">#DDDDDD</color>
+    <color name="divisor">#DCE6DC</color>
 </resources>

@@ -8,40 +8,64 @@
     android:orientation="vertical"
     tools:context=".NoticiasActivity">
 
-    <!-- Encabezado: escudo y logo UTEQ juntos en el centro -->
+    <!-- Encabezado: logo UTEQ centrado sobre fondo blanco -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="@color/white"
         android:gravity="center"
         android:orientation="horizontal"
-        android:paddingTop="16dp"
-        android:paddingBottom="8dp">
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
 
         <ImageView
             android:id="@+id/imgLogo"
-            android:layout_width="150dp"
+            android:layout_width="170dp"
             android:layout_height="80dp"
+            android:contentDescription="Logo UTEQ"
             android:scaleType="fitCenter"
             android:src="@drawable/logouteq" />
     </LinearLayout>
+
+    <!-- Franja dorada institucional -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="@color/uteq_gold" />
+
+    <!-- Título de la sección -->
+    <TextView
+        android:id="@+id/txtSeccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="4dp"
+        android:text="Noticias UTEQ"
+        android:textColor="@color/uteq_green"
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
     <ListView
         android:id="@+id/lstNoticias"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:layout_marginStart="16dp"
-        android:layout_marginEnd="16dp"
-        android:divider="@color/divisor"
-        android:dividerHeight="1dp" />
+        android:clipToPadding="false"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="12dp"
+        android:padding="12dp" />
 
     <!-- Pie de página -->
     <TextView
         android:id="@+id/txtPie"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="@color/uteq_green"
         android:gravity="center"
-        android:padding="14dp"
+        android:padding="12dp"
         android:text="UTEQ 2025"
-        android:textColor="@color/texto" />
+        android:textColor="@color/white"
+        android:textStyle="bold" />
 </LinearLayout>

@@ -76,8 +76,8 @@ class NoticiasActivity : AppCompatActivity() {
                             val categoria = data as? String ?: ""
                             (view as TextView).text = categoria
                             view.setTextColor(
-                                if (categoria.equals("Académica", true)) Color.parseColor("#D4B500")
-                                else Color.parseColor("#2E7D32")
+                                if (categoria.equals("Académica", true)) Color.parseColor("#D4A017")
+                                else Color.parseColor("#1B6E20")
                             )
                             true
                         }
