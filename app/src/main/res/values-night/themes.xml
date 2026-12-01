@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Se mantiene el diseño claro institucional también en modo oscuro -->
+    <style name="Base.Theme.Noticiasuteq" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Rectángulo rojo redondeado -->
+    <path
+        android:fillColor="@color/youtube"
+        android:pathData="M6,5h12a4,4 0,0 1,4 4v6a4,4 0,0 1,-4 4H6a4,4 0,0 1,-4 -4V9a4,4 0,0 1,4 -4z" />
+    <!-- Triángulo blanco de reproducción -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,8.8v6.4l5.2,-3.2z" />
+</vector>
