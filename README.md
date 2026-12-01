@@ -3,9 +3,9 @@
 Aplicación Android desarrollada en **Kotlin** que consulta información institucional de la **UTEQ** desde **Supabase** usando el SDK `supabase-kt`. Contiene tres pantallas con **ListView** y elementos personalizados: las **últimas noticias**, los **videos de resúmenes semanales** y las **revistas mensuales**. Las imágenes se cargan desde Internet con **Glide** y los enlaces se abren mediante **Intent**.
 
 <div align="center">
-  <img src="capturas/noticias.png" alt="Noticias UTEQ" width="250"/>
-  <img src="capturas/videos.png" alt="Videos UTEQ" width="250"/>
-  <img src="capturas/revistas.png" alt="Revistas UTEQ" width="250"/>
+  <img src="Screenshot_20261130_211252.png" alt="Noticias UTEQ" width="250"/>
+  <img src="Screenshot_20261130_211951.png" alt="Videos UTEQ" width="250"/>
+  <img src="Screenshot_20261130_212106.png" alt="Revistas UTEQ" width="250"/>
 </div>
 
 ## Pantallas
@@ -90,23 +90,4 @@ com.example.noticiasuteq/
 - **Pantalla de inicio:** se define en el `AndroidManifest.xml` mediante el `intent-filter` con `MAIN` y `LAUNCHER` en la actividad que se quiere ejecutar.
 - **SDK:** mínimo 30 (Android 11), objetivo 37.
 
-## Base de datos
 
-Las tablas `noticias`, `videos_youtube` y `revistas` tienen **RLS** activado, con una política de solo lectura (`lectura_publica`) para el rol `anon`.
-
-| Tabla | Columnas utilizadas |
-|---|---|
-| `noticias` | `id`, `titulo`, `categoria`, `fecha_publicacion`, `url`, `imagen` |
-| `videos_youtube` | `id`, `titulo`, `fecha_publicacion`, `url`, `imagen` |
-| `revistas` | `id`, `titulo`, `anio`, `mes`, `url`, `imagen` |
-
-## Configuración
-
-Agrega en el archivo `local.properties` (en la raíz del proyecto):
-
-```properties
-SUPABASE_URL=https://TU-PROYECTO.supabase.co
-SUPABASE_KEY=TU_ANON_KEY
-```
-
-> `local.properties` está incluido en `.gitignore`, por lo que las credenciales no se suben al repositorio.
