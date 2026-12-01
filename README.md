@@ -90,23 +90,4 @@ com.example.noticiasuteq/
 - **Pantalla de inicio:** se define en el `AndroidManifest.xml` mediante el `intent-filter` con `MAIN` y `LAUNCHER` en la actividad que se quiere ejecutar.
 - **SDK:** mínimo 30 (Android 11), objetivo 37.
 
-## Base de datos
 
-Las tablas `noticias`, `videos_youtube` y `revistas` tienen **RLS** activado, con una política de solo lectura (`lectura_publica`) para el rol `anon`.
-
-| Tabla | Columnas utilizadas |
-|---|---|
-| `noticias` | `id`, `titulo`, `categoria`, `fecha_publicacion`, `url`, `imagen` |
-| `videos_youtube` | `id`, `titulo`, `fecha_publicacion`, `url`, `imagen` |
-| `revistas` | `id`, `titulo`, `anio`, `mes`, `url`, `imagen` |
-
-## Configuración
-
-Agrega en el archivo `local.properties` (en la raíz del proyecto):
-
-```properties
-SUPABASE_URL=https://TU-PROYECTO.supabase.co
-SUPABASE_KEY=TU_ANON_KEY
-```
-
-> `local.properties` está incluido en `.gitignore`, por lo que las credenciales no se suben al repositorio.
